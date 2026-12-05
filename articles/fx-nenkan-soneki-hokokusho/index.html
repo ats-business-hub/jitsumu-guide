@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FX口座の「年間損益報告書」の見方。決済損益・スワップ・手数料のどこを見て、確定申告の「先物取引に係る雑所得等」へどう転記するか｜BON ZAM SHIBA</title>
+  <meta name="description" content="国内のFX会社では、1年分の取引の損益をまとめた「年間損益報告書」「年間取引報告書」などの書類を、取引画面などで交付しています。書類で見る項目（決済損益、スワップポイント、手数料）、未決済の建玉の扱い、確定申告書の第三表と計算明細書への転記の流れ、損失の繰越控除の考え方を整理します。税額や利益は保証しません。">
+  <meta name="robots" content="index,follow">
+  <meta property="og:title" content="FX口座の「年間損益報告書」の見方。決済損益・スワップ・手数料のどこを見て、確定申告の「先物取引に係る雑所得等」へどう転記するか｜BON ZAM SHIBA">
+  <meta property="og:description" content="国内のFX会社では、1年分の取引の損益をまとめた「年間損益報告書」「年間取引報告書」などの書類を、取引画面などで交付しています。書類で見る項目（決済損益、スワップポイント、手数料）、未決済の建玉の扱い、確定申告書の第三表と計算明細書への転記の流れ、損失の繰越控除の考え方を整理します。税額や利益は保証しません。">
+  <meta property="og:type" content="article">
+  <link rel="canonical" href="https://ats-business-hub.github.io/jitsumu-guide/articles/fx-nenkan-soneki-hokokusho/">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-desktop">
+      <div class="header-inner">
+        <a class="brand" href="../../">
+          <span class="mark">BZS</span>
+          <span class="brand-text">
+            <span class="brand-name">BON ZAM SHIBA</span>
+            <span class="brand-tag">働く人の実務ガイド</span>
+          </span>
+        </a>
+        <label class="nav-toggle" for="nav-check" aria-label="メニューを開く"><span></span></label>
+      </div>
+      <input type="checkbox" id="nav-check">
+      <nav class="site-nav" aria-label="主要">
+        <ul>
+          <li><a href="../../">トップ</a></li>
+          <li><a href="../../categories/it-tenshoku/">IT転職</a></li>
+          <li><a href="../../categories/fukugyo/">副業</a></li>
+          <li><a href="../../categories/zeikin/">確定申告・税金</a></li>
+          <li><a href="../../categories/toushi/">投資</a></li>
+          <li><a href="../../categories/furusato/">ふるさと納税</a></li>
+          <li><a href="../../categories/travel/">旅行予約</a></li>
+          <li><a href="../../about/">運営者情報</a></li>
+          <li><a href="../../privacy/">プライバシー・広告</a></li>
+          <li><a href="../../contact/">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  
+  <main>
+    <article class="wrap">
+      <header class="article-header measure">
+        <nav class="crumbs" aria-label="パンくず"><a href="../../">トップ</a> ／ <a href="../../categories/toushi/">投資</a> ／ FX口座の「年間損益報告書」の見方。決済損益・スワップ・手数料のどこを見て、確定申告の「先物取引に係る雑所得等」へどう転記するか</nav>
+        <p class="kicker">投資</p>
+        <h1>FX口座の「年間損益報告書」の見方。決済損益・スワップ・手数料のどこを見て、確定申告の「先物取引に係る雑所得等」へどう転記するか</h1>
+        <p class="meta">公開日（サイト原稿）：2026-12-05　記述の基準日：2026-12-05　更新日：2026-12-05</p>
+      </header>
+      <div class="measure">
+        <p class="pr-notice"><strong>広告（PR）について。</strong>本記事には、A8.net、バリューコマースなどのアフィリエイト（成果報酬型広告）リンクが含まれます。リンク経由で申し込みや利用があった場合、運営者が紹介料を受け取ることがあります。リンクはテキストのみです。就職、収入、税負担の軽減、投資の利益、最安値などを保証するものではありません。各サービスの対象条件・成果地点・料金は、申し込み前に公式ページで確認してください。</p>
+        <div class="article-body">
+          <p>FXで1年間取引すると、年明けにFX会社の取引画面などで「年間損益報告書」や「年間取引報告書」が見られるようになります。株の特定口座と違い、FXの利益は自分で確定申告をするのが基本なので、この書類が申告の元になります。</p>
+<p>この記事は、国内のFX会社の年間損益報告書を見るときの確認点と、確定申告への転記の流れを整理したものです。税務の相談ではありません。書類の名前や項目、交付時期は会社によって違います。税の扱いは国税庁の案内（タックスアンサー「外国為替証拠金取引（FX）の課税関係」など）で確認し、迷うときは税務署や税理士に相談してください。税額や利益は保証できません。</p>
+<h2>国内FXの利益の区分</h2>
+<p>国税庁の案内では、国内の金融商品取引業者などとの店頭FX取引の差金等決済による所得は、「先物取引に係る雑所得等」として、ほかの所得と分けて税額を計算する申告分離課税の対象とされています。税率は、所得税・復興特別所得税・住民税をあわせて20.315%と案内されています。海外の業者との取引は扱いが異なる場合があるので、国税庁の案内を確認してください。区分の全体は<a href="../../articles/fx-zeikin/">FXの税金と確定申告。所得の区分と、通算・繰越しの考え方</a>で整理しています。</p>
+<h2>年間損益報告書で見る項目</h2>
+<table>
+<thead>
+<tr>
+<th>項目</th>
+<th>確認すること</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>決済損益（売買損益）</td>
+<td>その年に決済した取引の損益の合計</td>
+</tr>
+<tr>
+<td>スワップポイント</td>
+<td>決済などで受け取った・支払ったスワップの合計。どの時点で計上しているかを会社の説明で確かめる</td>
+</tr>
+<tr>
+<td>手数料</td>
+<td>取引手数料がある場合の合計。必要経費として扱えるかを確かめる</td>
+</tr>
+<tr>
+<td>未決済の建玉</td>
+<td>年末に持ち越したポジションの評価損益。報告書の合計に含まれるかを確かめる</td>
+</tr>
+<tr>
+<td>対象期間</td>
+<td>1月1日から12月31日までの約定・受渡のどちらを基準にしているか</td>
+</tr>
+</tbody>
+</table>
+<p>未決済のポジションの評価損益は、決済するまで所得にならないのが基本とされています。年末にポジションを持ち越した場合は、報告書のどの欄が確定した損益かを、会社の説明で確かめてください。</p>
+<h2>確定申告への転記の流れ</h2>
+<ol>
+<li>年間損益報告書を取引画面からダウンロードし、保存する</li>
+<li>決済損益とスワップポイントの合計を、収入にあたる金額として確かめる</li>
+<li>必要経費にできるもの（取引手数料など）を整理する</li>
+<li>「先物取引に係る雑所得等の金額の計算明細書」に記入する</li>
+<li>計算した所得を、確定申告書の第三表（分離課税用）に転記する</li>
+</ol>
+<p>国税庁の「確定申告書等作成コーナー」では、画面の案内に沿って入力すると、明細書と申告書を作成できます。</p>
+<h2>複数のFX口座があるとき</h2>
+<p>複数のFX会社で取引した場合は、会社ごとの報告書の損益を合計します。国税庁の案内では、先物取引に係る雑所得等の中では損益を通算できるとされていますが、給与所得や株式の譲渡所得などとは通算できません。</p>
+<h2>損失が出た年</h2>
+<p>国税庁の案内では、先物取引に係る雑所得等の損失は、一定の要件のもとで翌年以後3年間繰り越して、先物取引に係る雑所得等から控除できるとされています。繰り越すには、損失が出た年に確定申告をし、その後も連続して確定申告をする必要があります。利益がなかった年も、損失を繰り越すなら申告を検討してください。</p>
+<h2>会社員の場合の「20万円」</h2>
+<p>給与所得者で、給与以外の所得が年20万円以下の場合、所得税の確定申告が不要になる場合があります。ただし住民税の申告は別に必要とされることがあり、医療費控除などで確定申告をするときはFXの所得も含めて申告します。自分が当てはまるかは、国税庁と住んでいる市区町村の案内で確かめてください。</p>
+<h2>報告書の交付方法や取引条件を確認できる窓口の例</h2>
+<p><strong>広告（PR）。</strong>年間損益報告書の交付時期・見方や、スワップポイントの計上の方法を、FX会社の公式案内で確認する一例として、<a href="https://px.a8.net/svt/ejp?a8mat=4BGNCL+GDF77M+1WP2+69WPU" target="_blank" rel="sponsored nofollow noopener noreferrer">DMM FX</a>、<a href="https://px.a8.net/svt/ejp?a8mat=4BGNCL+12P8N6+48D0+68EPE" target="_blank" rel="sponsored nofollow noopener noreferrer">FXTF</a>があります。報告書の名前と項目、交付時期は会社によって違います（最新の内容は<span class="unverified">未確認</span>）。特定の会社を勧めるものではなく、利益や税額は保証できません。FXは元本を超える損失が出る場合がある取引です。最新の条件は公式サイトでご確認ください。</p>
+<h2>よくある質問</h2>
+<p><strong>年間損益報告書は郵送されますか。</strong> 多くの会社では取引画面からの電子交付とされていますが、会社によって違います。交付時期とあわせて、各社の案内を確かめてください。</p>
+<p><strong>スワップポイントも課税されますか。</strong> 国税庁の案内では、スワップポイントも先物取引に係る雑所得等の収入に含まれるとされています。計上する時期は、会社の取扱いとあわせて確かめてください。</p>
+<p><strong>FXの損失と株の損失を合わせられますか。</strong> 区分が違うため、通算できないとされています。株の書類は<a href="../../articles/nenkan-torihiki-hokokusho/">特定口座の「年間取引報告書」の見方。1月に届いたら、譲渡損益・配当・源泉徴収税額のどこを確定申告で使うか</a>で整理しています。</p>
+<p><strong>報告書をなくしました。</strong> 多くの場合、取引画面から過去の分を再ダウンロードできます。保存期間は会社によって違うので、早めに保存してください。</p>
+<h2>まとめ</h2>
+<ul>
+<li>国内FXの利益は「先物取引に係る雑所得等」で、申告分離課税（税率20.315%と案内）</li>
+<li>年間損益報告書では、決済損益・スワップ・手数料と、未決済の建玉の扱いを見る</li>
+<li>計算明細書を作り、確定申告書の第三表に転記する</li>
+<li>損失を繰り越すなら、損失の年から連続して確定申告をする</li>
+<li>最新の税の扱いは、国税庁の案内でご確認ください</li>
+</ul>
+        </div>
+        <p class="article-endnote">本記事は一般的な情報提供です。税務助言、投資助言、特定の商品・業者・求人の推奨ではありません。制度やサービス内容は変わることがあります。最新の公式情報を確認してください。確認できていない事項は「未確認」と表示しています。就職、収入、税負担の軽減、投資の利益、最安値などは保証できません。</p>
+        <section class="related"><h2>関連する記事</h2><ul><li><a href="../../articles/nisa-nennai/">新NISAで年内に確認すること（使い残した年間投資枠は繰り越せない）</a></li><li><a href="../../articles/fx-chart-beginner/">初心者向け。FXチャートの見方と、取引の前に確認すること</a></li><li><a href="../../articles/nisa-tokutei/">新NISAと特定口座の違い。先に知る仕組みと税金</a></li><li><a href="../../articles/shogaku-kabu-chui/">少額から始める株式投資で、先に確認したい注意点</a></li></ul></section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <ul class="footer-nav">
+        <li><a href="../../">トップ</a></li>
+          <li><a href="../../categories/it-tenshoku/">IT転職</a></li>
+          <li><a href="../../categories/fukugyo/">副業</a></li>
+          <li><a href="../../categories/zeikin/">確定申告・税金</a></li>
+          <li><a href="../../categories/toushi/">投資</a></li>
+          <li><a href="../../categories/furusato/">ふるさと納税</a></li>
+          <li><a href="../../categories/travel/">旅行予約</a></li>
+          <li><a href="../../about/">運営者情報</a></li>
+          <li><a href="../../privacy/">プライバシー・広告</a></li>
+          <li><a href="../../contact/">お問い合わせ</a></li>
+      </ul>
+      <nav class="sister-sites" aria-label="姉妹サイト">
+        <h2>姉妹サイト</h2>
+        <ul>
+        <li><a href="https://ats-business-hub.github.io/travel-yoyaku-guide/">旅の予約ノート</a></li>
+        <li><a href="https://ats-business-hub.github.io/toushi-fx-nyumon/">はじめての投資・FX入門</a></li>
+        <li><a href="https://jobs.agtwn.com/">IT転職・社内SEガイド</a></li>
+        <li><a href="https://ats-business-hub.github.io/hikari-kaisen-guide/">光回線の申し込み前ノート</a></li>
+        <li><a href="https://ats-business-hub.github.io/hoken-sodan-guide/">保険相談の確認ノート</a></li>
+        <li><a href="https://ats-business-hub.github.io/online-school-guide/">オンラインスクールの申し込み前ノート</a></li>
+        </ul>
+      </nav>
+      <p>運営：BON ZAM SHIBA　｜　働く人の実務ガイド</p>
+      <p>記事内のリンクの一部には、A8.net、バリューコマースなどのアフィリエイト（成果報酬型広告）が含まれます。詳細は「プライバシー・広告」をご覧ください。</p>
+      <p>就職、転職、収入、税負担の軽減、投資の利益、最安値などを保証するものではありません。制度や各サービスの条件は公式情報で確認してください。確認できていない事項は「未確認」と表示します。</p>
+      <p class="small">© 2026 BON ZAM SHIBA</p>
+    </div>
+  </footer>
+</body>
+</html>
