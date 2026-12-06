@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ITエンジニアの転職で、GitHubや個人開発の成果物を応募書類に載せるとき。見せるもの・見せないもの、仕事のコードと権利の確認、職務経歴書への書き方｜BON ZAM SHIBA</title>
+  <meta name="description" content="IT転職の応募書類に、GitHubのアカウントや個人で作ったアプリ・ブログのURLを載せることがあります。載せるかどうかの決め方、公開前に見直すリポジトリの中身（秘密情報・会社のコード・他人の著作物）、READMEに書いておくこと、職務経歴書での書き方と面接での説明の順番を整理します。書類選考の通過や内定は保証しません。">
+  <meta name="robots" content="index,follow">
+  <meta property="og:title" content="ITエンジニアの転職で、GitHubや個人開発の成果物を応募書類に載せるとき。見せるもの・見せないもの、仕事のコードと権利の確認、職務経歴書への書き方｜BON ZAM SHIBA">
+  <meta property="og:description" content="IT転職の応募書類に、GitHubのアカウントや個人で作ったアプリ・ブログのURLを載せることがあります。載せるかどうかの決め方、公開前に見直すリポジトリの中身（秘密情報・会社のコード・他人の著作物）、READMEに書いておくこと、職務経歴書での書き方と面接での説明の順番を整理します。書類選考の通過や内定は保証しません。">
+  <meta property="og:type" content="article">
+  <link rel="canonical" href="https://ats-business-hub.github.io/jitsumu-guide/articles/it-github-portfolio/">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-desktop">
+      <div class="header-inner">
+        <a class="brand" href="../../">
+          <span class="mark">BZS</span>
+          <span class="brand-text">
+            <span class="brand-name">BON ZAM SHIBA</span>
+            <span class="brand-tag">働く人の実務ガイド</span>
+          </span>
+        </a>
+        <label class="nav-toggle" for="nav-check" aria-label="メニューを開く"><span></span></label>
+      </div>
+      <input type="checkbox" id="nav-check">
+      <nav class="site-nav" aria-label="主要">
+        <ul>
+          <li><a href="../../">トップ</a></li>
+          <li><a href="../../categories/it-tenshoku/">IT転職</a></li>
+          <li><a href="../../categories/fukugyo/">副業</a></li>
+          <li><a href="../../categories/zeikin/">確定申告・税金</a></li>
+          <li><a href="../../categories/toushi/">投資</a></li>
+          <li><a href="../../categories/furusato/">ふるさと納税</a></li>
+          <li><a href="../../categories/travel/">旅行予約</a></li>
+          <li><a href="../../about/">運営者情報</a></li>
+          <li><a href="../../privacy/">プライバシー・広告</a></li>
+          <li><a href="../../contact/">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  
+  <main>
+    <article class="wrap">
+      <header class="article-header measure">
+        <nav class="crumbs" aria-label="パンくず"><a href="../../">トップ</a> ／ <a href="../../categories/it-tenshoku/">IT転職</a> ／ ITエンジニアの転職で、GitHubや個人開発の成果物を応募書類に載せるとき。見せるもの・見せないもの、仕事のコードと権利の確認、職務経歴書への書き方</nav>
+        <p class="kicker">IT転職</p>
+        <h1>ITエンジニアの転職で、GitHubや個人開発の成果物を応募書類に載せるとき。見せるもの・見せないもの、仕事のコードと権利の確認、職務経歴書への書き方</h1>
+        <p class="meta">公開日（サイト原稿）：2026-12-06　記述の基準日：2026-12-06　更新日：2026-12-06</p>
+      </header>
+      <div class="measure">
+        <p class="pr-notice"><strong>広告（PR）について。</strong>本記事には、A8.net、バリューコマースなどのアフィリエイト（成果報酬型広告）リンクが含まれます。リンク経由で申し込みや利用があった場合、運営者が紹介料を受け取ることがあります。リンクはテキストのみです。就職、収入、税負担の軽減、投資の利益、最安値などを保証するものではありません。各サービスの対象条件・成果地点・料金は、申し込み前に公式ページで確認してください。</p>
+        <div class="article-body">
+          <p>ITエンジニアの転職では、職務経歴書のほかに、GitHubのアカウントや、個人で作ったアプリ・技術ブログのURLを応募書類に載せることがあります。実際に動くものや書いたコードは、書類の文章だけでは伝わりにくい技術の幅を示す材料になる一方、見直さずに公開すると、秘密情報や前の会社の権利に関わるものを出してしまうおそれもあります。</p>
+<p>この記事は、GitHubや個人開発の成果物を応募書類に載せるときの確認点を整理したものです。法律相談ではありません。権利や契約の判断は、勤務先の規程や専門家に確認してください。書類選考の通過や内定は保証できません。</p>
+<h2>まず、載せるかどうかを決める</h2>
+<p>成果物のURLは必須ではありません。業務のコードは公開できないのが普通で、GitHubに公開リポジトリがなくても、職務経歴書で経験を伝えることはできます（<a href="../../articles/it-shokumu-keirekisho/">ITエンジニアの職務経歴書の書き方。担当工程・使った技術・役割・成果を分けて書き、社外秘を書かずに伝える工夫</a>）。</p>
+<table>
+<thead>
+<tr>
+<th>状況</th>
+<th>考え方の例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>未経験からの応募</td>
+<td>学習の過程や作ったものが、意欲と基礎を示す材料になる（<a href="../../articles/mikeiken-it-tenshoku/">未経験からIT業界に転職するときの手順と、先に確認すること</a>）</td>
+</tr>
+<tr>
+<td>実務経験がある</td>
+<td>実務の説明が中心。個人開発は、使いたい技術や関心を補足する位置づけ</td>
+</tr>
+<tr>
+<td>公開できるものがない</td>
+<td>無理に作らず、職務経歴書で担当工程と技術を具体的に書く</td>
+</tr>
+</tbody>
+</table>
+<h2>公開する前に見直すこと</h2>
+<p>載せると決めたら、応募先の人が見る前提で、リポジトリの中身を見直します。</p>
+<ul>
+<li><strong>秘密情報</strong>：APIキー、パスワード、接続先、個人情報が、コードや設定ファイル、過去のコミット履歴に残っていないか</li>
+<li><strong>会社のコード</strong>：勤務先や前の勤務先で書いたコードや、業務の資料を含んでいないか</li>
+<li><strong>取引先の情報</strong>：顧客名や社内のシステム名が、READMEやコメントに出ていないか</li>
+<li><strong>他人の著作物</strong>：ライブラリや画像、フォントなどのライセンスに沿った使い方か</li>
+<li><strong>古いリポジトリ</strong>：今の自分の技術と大きく違う、途中で止まったものを、そのまま上位に見せていないか</li>
+</ul>
+<p>秘密情報は、ファイルから消しても履歴に残ることがあります。一度公開してしまった鍵やパスワードは、無効にして新しく発行し直すのが基本です。</p>
+<p>業務で書いたコードの権利は、通常は勤務先に帰属する扱いになっていることが多く、就業規則や秘密保持の誓約書に定めがあります。前の会社の誓約書で確認する点は、<a href="../../articles/it-kyogyo-shuhi/">IT転職の前に、前の会社の誓約書（秘密保持・競業避止）を確認する。持ち出さないものと、転職先に伝えること</a>で整理しています。</p>
+<h2>見てもらいやすくする工夫</h2>
+<p>応募先の担当者が、限られた時間で見ることを前提にします。</p>
+<ul>
+<li>見てほしいリポジトリを2〜3個に絞り、プロフィールの固定表示（ピン留め）などで上に出す</li>
+<li>READMEに「何を作ったか」「使った技術」「工夫した点・苦労した点」「動かし方」を書く</li>
+<li>動くものがあれば、画面のスクリーンショットや、動作を確認できるURLを載せる</li>
+<li>一人で作ったのか、複数人で作ったのか、自分の担当がどこかを書く</li>
+</ul>
+<h2>職務経歴書への書き方の例</h2>
+<p>職務経歴書には、URLだけでなく、何を見てほしいかを一言添えます。</p>
+<ul>
+<li>「個人開発：家計簿Webアプリ（Python／Django、PostgreSQL）。認証と集計画面を設計・実装。READMEに構成と工夫した点を記載」</li>
+<li>「GitHub：学習用リポジトリ。テストコードの書き方を練習した記録を含みます」</li>
+</ul>
+<p>業務の経験と個人開発は、欄を分けて書くと、読み手が混同しにくくなります。</p>
+<h2>面接で説明する順番</h2>
+<ol>
+<li>作った目的（なぜ作ったか）</li>
+<li>技術の選び方（なぜその技術を選んだか）</li>
+<li>うまくいかなかったことと、どう直したか</li>
+<li>今後直したい点</li>
+</ol>
+<p>完成度よりも、考え方や直し方を話せるかが見られることがあります。30代・40代の転職で経験をどう伝えるかは、<a href="../../articles/it-tenshoku-30-40/">30代・40代のITエンジニア転職の進め方</a>も参考にしてください。</p>
+<h2>応募書類の見せ方を相談できる窓口の例</h2>
+<p><strong>広告（PR）。</strong>職務経歴書やポートフォリオの見せ方を相談できる窓口の一例として、社内SEの求人を中心に探すなら<a href="https://px.a8.net/svt/ejp?a8mat=4BGNCJ+3R5GN6+3IZO+I3D2Q" target="_blank" rel="sponsored nofollow noopener noreferrer">社内SE転職ナビ</a>、ITエンジニアの転職相談なら<a href="https://px.a8.net/svt/ejp?a8mat=4BGNCI+BZNBWI+5B0Y+HWAG2" target="_blank" rel="sponsored nofollow noopener noreferrer">TechGO（テックゴー）</a>があります。書類の添削をどこまで行うかや、扱う求人は、サービスと時期によって違います（最新の内容は<span class="unverified">未確認</span>）。特定のサービスを勧めるものではなく、書類選考の通過や内定、年収は保証できません。最新の条件は公式サイトでご確認ください。</p>
+<h2>よくある質問</h2>
+<p><strong>GitHubの草（コントリビューション）が少ないと不利ですか。</strong> 活動量だけで判断されるとは限りません。見てほしいリポジトリの中身と、READMEでの説明を整えるほうが伝わりやすくなります。</p>
+<p><strong>業務で作ったものを、社名を伏せて紹介してもよいですか。</strong> コードや画面をそのまま載せるのは避け、職務経歴書で「どんなシステムで、何を担当したか」を文章で書くのが基本です。社名を伏せても、守秘義務の対象になる情報があります。</p>
+<p><strong>チュートリアルをなぞったものでも載せてよいですか。</strong> 載せる場合は、教材をもとにしたことを書き、自分で加えた部分を説明してください。</p>
+<p><strong>非公開のリポジトリを見てもらうことはできますか。</strong> 応募先に招待して見てもらう方法もありますが、相手の手間が増えます。必要な場合は、選考の担当者に確認してください。</p>
+<h2>まとめ</h2>
+<ul>
+<li>成果物のURLは必須ではない。載せるなら、見てほしいものを絞る</li>
+<li>公開前に、秘密情報、会社のコード、取引先の情報、ライセンスを見直す</li>
+<li>READMEに、目的・技術・工夫・動かし方・自分の担当を書く</li>
+<li>職務経歴書では、業務の経験と個人開発を分けて書く</li>
+<li>最新の条件は、各サービスの公式サイトでご確認ください</li>
+</ul>
+        </div>
+        <p class="article-endnote">本記事は一般的な情報提供です。税務助言、投資助言、特定の商品・業者・求人の推奨ではありません。制度やサービス内容は変わることがあります。最新の公式情報を確認してください。確認できていない事項は「未確認」と表示しています。就職、収入、税負担の軽減、投資の利益、最安値などは保証できません。</p>
+        <section class="related"><h2>関連する記事</h2><ul><li><a href="../../articles/shanai-se-agent/">社内SEを目指すときに、転職エージェントで先に確かめること</a></li><li><a href="../../articles/daini-shinsotsu/">20代の第二新卒・未経験転職で、応募の前に確認すること</a></li><li><a href="../../articles/shanai-se-shigoto/">社内SEの仕事内容と、向いている人・負担になりやすいところ</a></li><li><a href="../../articles/mikeiken-it-tenshoku/">未経験からIT業界に転職するときの手順と、先に確認すること</a></li></ul></section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <ul class="footer-nav">
+        <li><a href="../../">トップ</a></li>
+          <li><a href="../../categories/it-tenshoku/">IT転職</a></li>
+          <li><a href="../../categories/fukugyo/">副業</a></li>
+          <li><a href="../../categories/zeikin/">確定申告・税金</a></li>
+          <li><a href="../../categories/toushi/">投資</a></li>
+          <li><a href="../../categories/furusato/">ふるさと納税</a></li>
+          <li><a href="../../categories/travel/">旅行予約</a></li>
+          <li><a href="../../about/">運営者情報</a></li>
+          <li><a href="../../privacy/">プライバシー・広告</a></li>
+          <li><a href="../../contact/">お問い合わせ</a></li>
+      </ul>
+      <nav class="sister-sites" aria-label="姉妹サイト">
+        <h2>姉妹サイト</h2>
+        <ul>
+        <li><a href="https://ats-business-hub.github.io/travel-yoyaku-guide/">旅の予約ノート</a></li>
+        <li><a href="https://ats-business-hub.github.io/toushi-fx-nyumon/">はじめての投資・FX入門</a></li>
+        <li><a href="https://jobs.agtwn.com/">IT転職・社内SEガイド</a></li>
+        <li><a href="https://ats-business-hub.github.io/hikari-kaisen-guide/">光回線の申し込み前ノート</a></li>
+        <li><a href="https://ats-business-hub.github.io/hoken-sodan-guide/">保険相談の確認ノート</a></li>
+        <li><a href="https://ats-business-hub.github.io/online-school-guide/">オンラインスクールの申し込み前ノート</a></li>
+        </ul>
+      </nav>
+      <p>運営：BON ZAM SHIBA　｜　働く人の実務ガイド</p>
+      <p>記事内のリンクの一部には、A8.net、バリューコマースなどのアフィリエイト（成果報酬型広告）が含まれます。詳細は「プライバシー・広告」をご覧ください。</p>
+      <p>就職、転職、収入、税負担の軽減、投資の利益、最安値などを保証するものではありません。制度や各サービスの条件は公式情報で確認してください。確認できていない事項は「未確認」と表示します。</p>
+      <p class="small">© 2026 BON ZAM SHIBA</p>
+    </div>
+  </footer>
+</body>
+</html>
