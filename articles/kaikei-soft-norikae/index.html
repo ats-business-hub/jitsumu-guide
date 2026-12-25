@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>個人事業主の会計ソフトの乗り換え手順。切り替える時期、移せるデータ（仕訳・開始残高・科目）、freee・弥生・マネーフォワードの公式ヘルプで確かめる点と、二重払いを避ける解約の順番｜BON ZAM SHIBA</title>
-  <meta name="description" content="個人事業主が会計ソフト（freee会計、弥生、マネーフォワード クラウド）を乗り換えるときの手順を、各社の公式ヘルプの案内に沿って整理します。切り替える時期の決め方、移せるデータの種類（仕訳、開始残高、勘定科目）、CSVの出し方と取り込み方の例、取り込み後の確認、旧ソフトの解約とデータ保存の順番をまとめます。実機での移行は試しておらず、結果は保証しません。">
+  <meta name="description" content="個人事業主が会計ソフトを乗り換える時期は、年の初めか、年の途中かのどちらかにすると整理しやすくなります。移せるデータ、書き出しと取り込みの手順、取り込んだあとの確認、二重払いを避けるために旧ソフトの解約を最後にする順番を整理します。">
   <meta name="robots" content="index,follow">
   <meta property="og:title" content="個人事業主の会計ソフトの乗り換え手順。切り替える時期、移せるデータ（仕訳・開始残高・科目）、freee・弥生・マネーフォワードの公式ヘルプで確かめる点と、二重払いを避ける解約の順番｜BON ZAM SHIBA">
-  <meta property="og:description" content="個人事業主が会計ソフト（freee会計、弥生、マネーフォワード クラウド）を乗り換えるときの手順を、各社の公式ヘルプの案内に沿って整理します。切り替える時期の決め方、移せるデータの種類（仕訳、開始残高、勘定科目）、CSVの出し方と取り込み方の例、取り込み後の確認、旧ソフトの解約とデータ保存の順番をまとめます。実機での移行は試しておらず、結果は保証しません。">
+  <meta property="og:description" content="個人事業主が会計ソフトを乗り換える時期は、年の初めか、年の途中かのどちらかにすると整理しやすくなります。移せるデータ、書き出しと取り込みの手順、取り込んだあとの確認、二重払いを避けるために旧ソフトの解約を最後にする順番を整理します。">
   <meta property="og:type" content="article">
   <link rel="canonical" href="https://ats-business-hub.github.io/jitsumu-guide/articles/kaikei-soft-norikae/">
   <link rel="stylesheet" href="../../assets/css/style.css">
@@ -23,6 +23,46 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "BON ZAM SHIBA", "item": "https://ats-business-hub.github.io/jitsumu-guide/"}, {"@type": "ListItem", "position": 2, "name": "副業", "item": "https://ats-business-hub.github.io/jitsumu-guide/categories/fukugyo/"}, {"@type": "ListItem", "position": 3, "name": "個人事業主の会計ソフトの乗り換え手順。切り替える時期、移せるデータ（仕訳・開始残高・科目）、freee・弥生・マネーフォワードの公式ヘルプで確かめる点と、二重払いを避ける解約の順番", "item": "https://ats-business-hub.github.io/jitsumu-guide/articles/kaikei-soft-norikae/"}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "個人事業主の会計ソフトの乗り換え手順。切り替える時期、移せるデータ（仕訳・開始残高・科目）、freee・弥生・マネーフォワードの公式ヘルプで確かめる点と、二重払いを避ける解約の順番", "description": "個人事業主が会計ソフト（freee会計、弥生、マネーフォワード クラウド）を乗り換えるときの手順を、各社の公式ヘルプの案内に沿って整理します。切り替える時期の決め方、移せるデータの種類（仕訳、開始残高、勘定科目）、CSVの出し方と取り込み方の例、取り込み後の確認、旧ソフトの解約とデータ保存の順番をまとめます。実機での移行は試しておらず、結果は保証しません。", "inLanguage": "ja", "mainEntityOfPage": "https://ats-business-hub.github.io/jitsumu-guide/articles/kaikei-soft-norikae/", "author": {"@type": "Organization", "name": "BON ZAM SHIBA", "url": "https://ats-business-hub.github.io/jitsumu-guide/"}, "publisher": {"@type": "Organization", "name": "BON ZAM SHIBA", "url": "https://ats-business-hub.github.io/jitsumu-guide/"}, "datePublished": "2026-12-07", "dateModified": "2026-12-07", "image": "https://ats-business-hub.github.io/jitsumu-guide/ogp.png"}</script>
   <!-- seo-inject:end -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "年の途中で乗り換えてもよいですか。",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "できますが、1月から切り替え日までの仕訳を新しいソフトに移す必要があります。取り込みの対応範囲を、事前にヘルプで確認してください。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "確定申告の直前に替えても大丈夫ですか。",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "おすすめしにくい時期です。前年分は旧ソフトで申告まで終わらせ、そのあとに替えるほうが安全です。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "旧ソフトのデータは、いつまで残せばよいですか。",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "帳簿や書類の保存期間は、国税庁の案内で確認してください。解約するとデータを見られなくなるソフトがあるので、解約の前に書き出して保存します。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "銀行やカードの連携は、新しいソフトでやり直しですか。",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "一般に、新しいソフトで改めて連携の設定をします。連携の始まる日付と、旧ソフトで入力済みの取引が重ならないように注意してください。"
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <header class="site-header">
@@ -66,6 +106,7 @@
       </header>
       <div class="measure">
         <p class="pr-notice"><strong>広告（PR）について。</strong>本記事には、A8.net、バリューコマースなどのアフィリエイト（成果報酬型広告）リンクが含まれます。リンク経由で申し込みや利用があった場合、運営者が紹介料を受け取ることがあります。リンクはテキストのみです。就職、収入、税負担の軽減、投資の利益、最安値などを保証するものではありません。各サービスの対象条件・成果地点・料金は、申し込み前に公式ページで確認してください。 記事の作成方針は<a href="../../editorial/">編集方針</a>をご覧ください。</p>
+        <p class="pr-notice"><strong>先に答え。</strong>個人事業主が会計ソフトを乗り換える時期は、年の初め（1月）から新しいソフトにするか、年の途中から替えるかのどちらかにすると整理しやすくなります。年の途中から替える場合は、1月から切り替え日までの仕訳を新しいソフトに取り込む必要があります。旧ソフトは、新しいソフトで帳簿の確認が終わるまで解約しないでください。解約するとデータを見られなくなるソフトがあるためです。</p>
         <div class="article-body">
           <p>料金や使い勝手が合わなくなり、会計ソフトを替えたいと考える個人事業主は少なくありません。ただ、途中の月から替えると、データの二重入力や、旧ソフトとの二重払いが起きやすくなります。</p>
 <p>この記事は、会計ソフトの乗り換えの手順を、freee・弥生・マネーフォワードの公式ヘルプ（2026-12-07確認）の案内に沿って整理したものです。<strong>実際に移行を試した結果ではありません。</strong>画面や対応範囲は製品・プランで違い、変わることもあります。操作の前に、乗り換え先と乗り換え元の公式ヘルプを必ず確認してください。</p>
