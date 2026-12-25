@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>FXのIFD・OCO・IFO注文の基本と、使う前に確認すること｜BON ZAM SHIBA</title>
-  <meta name="description" content="FXの特殊注文であるIFD、OCO、IFO（IFDOCO）の仕組みと、有効期限、約定しない場合、スリッページなど、使う前に確認する点を整理します。利益や損失の限定は保証しません。">
+  <meta name="description" content="FXのIFD・OCO・IFO注文の仕組みと、使う前に確認することを整理します。3つの注文のおおまかな仕組み、有効期限やスリッページ、窓開けの扱い、逆指値でも損失が必ず決めた額で止まるとは限らないこと、デモ口座で動きを確かめることを扱います。">
   <meta name="robots" content="index,follow">
   <meta property="og:title" content="FXのIFD・OCO・IFO注文の基本と、使う前に確認すること｜BON ZAM SHIBA">
-  <meta property="og:description" content="FXの特殊注文であるIFD、OCO、IFO（IFDOCO）の仕組みと、有効期限、約定しない場合、スリッページなど、使う前に確認する点を整理します。利益や損失の限定は保証しません。">
+  <meta property="og:description" content="FXのIFD・OCO・IFO注文の仕組みと、使う前に確認することを整理します。3つの注文のおおまかな仕組み、有効期限やスリッページ、窓開けの扱い、逆指値でも損失が必ず決めた額で止まるとは限らないこと、デモ口座で動きを確かめることを扱います。">
   <meta property="og:type" content="article">
   <link rel="canonical" href="https://ats-business-hub.github.io/jitsumu-guide/articles/fx-ifd-oco/">
   <link rel="stylesheet" href="../../assets/css/style.css">
@@ -23,6 +23,38 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "BON ZAM SHIBA", "item": "https://ats-business-hub.github.io/jitsumu-guide/"}, {"@type": "ListItem", "position": 2, "name": "投資", "item": "https://ats-business-hub.github.io/jitsumu-guide/categories/toushi/"}, {"@type": "ListItem", "position": 3, "name": "FXのIFD・OCO・IFO注文の基本と、使う前に確認すること", "item": "https://ats-business-hub.github.io/jitsumu-guide/articles/fx-ifd-oco/"}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "FXのIFD・OCO・IFO注文の基本と、使う前に確認すること", "description": "FXの特殊注文であるIFD、OCO、IFO（IFDOCO）の仕組みと、有効期限、約定しない場合、スリッページなど、使う前に確認する点を整理します。利益や損失の限定は保証しません。", "inLanguage": "ja", "mainEntityOfPage": "https://ats-business-hub.github.io/jitsumu-guide/articles/fx-ifd-oco/", "author": {"@type": "Organization", "name": "BON ZAM SHIBA", "url": "https://ats-business-hub.github.io/jitsumu-guide/"}, "publisher": {"@type": "Organization", "name": "BON ZAM SHIBA", "url": "https://ats-business-hub.github.io/jitsumu-guide/"}, "datePublished": "2026-11-20", "dateModified": "2026-12-02", "image": "https://ats-business-hub.github.io/jitsumu-guide/ogp.png"}</script>
   <!-- seo-inject:end -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "IFO注文を出しておけば、損失は必ず決めた額で止まりますか。",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "止まるとは限りません。急な値動きや窓開けでは、逆指値が指定価格から離れて約定することがあります。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "OCOの片方が約定したのに、もう片方が残っているように見えます。",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "通常は自動で取り消されますが、画面の反映や注文の種類によって見え方が違うことがあります。注文履歴を確認し、分からない場合はFX会社のサポートに問い合わせてください。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "特殊注文に追加の手数料はかかりますか。",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "FX会社によって違います。取引手数料やスプレッドの扱いは、公式の案内で確認してください。"
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <header class="site-header">
@@ -66,6 +98,7 @@
       </header>
       <div class="measure">
         <p class="pr-notice"><strong>広告（PR）について。</strong>本記事には、A8.net、バリューコマースなどのアフィリエイト（成果報酬型広告）リンクが含まれます。リンク経由で申し込みや利用があった場合、運営者が紹介料を受け取ることがあります。リンクはテキストのみです。就職、収入、税負担の軽減、投資の利益、最安値などを保証するものではありません。各サービスの対象条件・成果地点・料金は、申し込み前に公式ページで確認してください。 記事の作成方針は<a href="../../editorial/">編集方針</a>をご覧ください。</p>
+        <p class="pr-notice"><strong>先に答え。</strong>IFDは、新規の注文が約定したあとに決済の注文が有効になる注文方法です。OCOは、2つの注文を同時に出し、片方が約定するともう片方が取り消される注文方法です。IFO（IFDOCO）は、この2つを組み合わせたものです。ただし、逆指値を置いても、急な値動きや窓開けでは指定した価格から離れて約定することがあり、損失が必ず決めた額で止まるとは限りません。注文の名称や細かい動作はFX会社によって違うため、利用する会社の取引ルールで確認してください。</p>
         <div class="article-body">
           <p class="next-step-jump"><a href="#aff-cta">▶ 公式ページで確認する窓口の例は本文中へ（広告を含みます）</a></p>
           <p>FXの取引画面には、成行や指値のほかに、「IFD」「OCO」「IFO（IFDOCO）」といった注文方法が並んでいることがあります。新規の注文と同時に、利益確定や損切りの注文まで出しておけるため、画面を見続けられない人に向く、と紹介されることがあります。一方で、仕組みを理解しないまま使うと、思っていない価格で約定したり、片方の注文が残ったままになったりします。</p>
