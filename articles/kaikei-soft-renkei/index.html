@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>会計ソフトの銀行口座・クレジットカード連携。確定申告の前に設定しておくことと、自動で取り込んだ明細の確認点｜BON ZAM SHIBA</title>
-  <meta name="description" content="個人事業主や副業の記帳では、会計ソフトに銀行口座やクレジットカードを連携させて明細を取り込む方法があります。連携の前に決めること、取り込める期間、カード払いの二重計上、私用の取引の扱い、自動仕訳のルール、連携が切れたときの対応を整理します。申告の正確さや税額は保証しません。">
+  <meta name="description" content="会計ソフトに銀行口座やクレジットカードを連携すると、明細を自動で取り込めます。連携の前に決めること、取り込める期間、カード払いの二重計上、私用の取引の扱い、連携が切れたときの対応を整理します。">
   <meta name="robots" content="index,follow">
   <meta property="og:title" content="会計ソフトの銀行口座・クレジットカード連携。確定申告の前に設定しておくことと、自動で取り込んだ明細の確認点｜BON ZAM SHIBA">
-  <meta property="og:description" content="個人事業主や副業の記帳では、会計ソフトに銀行口座やクレジットカードを連携させて明細を取り込む方法があります。連携の前に決めること、取り込める期間、カード払いの二重計上、私用の取引の扱い、自動仕訳のルール、連携が切れたときの対応を整理します。申告の正確さや税額は保証しません。">
+  <meta property="og:description" content="会計ソフトに銀行口座やクレジットカードを連携すると、明細を自動で取り込めます。連携の前に決めること、取り込める期間、カード払いの二重計上、私用の取引の扱い、連携が切れたときの対応を整理します。">
   <meta property="og:type" content="article">
   <link rel="canonical" href="https://ats-business-hub.github.io/jitsumu-guide/articles/kaikei-soft-renkei/">
   <link rel="stylesheet" href="../../assets/css/style.css">
@@ -23,6 +23,38 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "BON ZAM SHIBA", "item": "https://ats-business-hub.github.io/jitsumu-guide/"}, {"@type": "ListItem", "position": 2, "name": "確定申告・税金", "item": "https://ats-business-hub.github.io/jitsumu-guide/categories/zeikin/"}, {"@type": "ListItem", "position": 3, "name": "会計ソフトの銀行口座・クレジットカード連携。確定申告の前に設定しておくことと、自動で取り込んだ明細の確認点", "item": "https://ats-business-hub.github.io/jitsumu-guide/articles/kaikei-soft-renkei/"}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "会計ソフトの銀行口座・クレジットカード連携。確定申告の前に設定しておくことと、自動で取り込んだ明細の確認点", "description": "個人事業主や副業の記帳では、会計ソフトに銀行口座やクレジットカードを連携させて明細を取り込む方法があります。連携の前に決めること、取り込める期間、カード払いの二重計上、私用の取引の扱い、自動仕訳のルール、連携が切れたときの対応を整理します。申告の正確さや税額は保証しません。", "inLanguage": "ja", "mainEntityOfPage": "https://ats-business-hub.github.io/jitsumu-guide/articles/kaikei-soft-renkei/", "author": {"@type": "Organization", "name": "BON ZAM SHIBA", "url": "https://ats-business-hub.github.io/jitsumu-guide/"}, "publisher": {"@type": "Organization", "name": "BON ZAM SHIBA", "url": "https://ats-business-hub.github.io/jitsumu-guide/"}, "datePublished": "2026-11-24", "dateModified": "2026-12-02", "image": "https://ats-business-hub.github.io/jitsumu-guide/ogp.png"}</script>
   <!-- seo-inject:end -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "連携すれば、記帳は自動で終わりますか。",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "いいえ。取り込まれるのは明細で、事業の取引かどうか、どの科目にするかの確認は必要です。現金で払った取引は、手入力が必要なことが多いです。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "途中から連携した場合、前の取引はどうなりますか。",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "取り込める期間を過ぎた明細は、自動では入りません。通帳やカードの明細を見て、手入力などで補ってください。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "取り込んだ明細を消したら、銀行のデータも消えますか。",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "一般に、ソフト上の記録を消しても、銀行やカード会社のデータは消えません。ただし、ソフトの仕様は各社の案内で確認してください。"
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <header class="site-header">
@@ -66,6 +98,7 @@
       </header>
       <div class="measure">
         <p class="pr-notice"><strong>広告（PR）について。</strong>本記事には、A8.net、バリューコマースなどのアフィリエイト（成果報酬型広告）リンクが含まれます。リンク経由で申し込みや利用があった場合、運営者が紹介料を受け取ることがあります。リンクはテキストのみです。就職、収入、税負担の軽減、投資の利益、最安値などを保証するものではありません。各サービスの対象条件・成果地点・料金は、申し込み前に公式ページで確認してください。 記事の作成方針は<a href="../../editorial/">編集方針</a>をご覧ください。</p>
+        <p class="pr-notice"><strong>先に答え。</strong>会計ソフトの多くは、銀行口座やクレジットカードと連携して、明細を自動で取り込む機能を用意しています。うまく使えば入力の手間は減りますが、取り込んだ明細をそのまま確定させると、二重計上や私用の取引の混入が起きることもあります。特定のソフトの機能や料金は示しません。最新の取扱いは国税庁の案内で、ソフトの機能は各社の公式サイトで確認してください。</p>
         <div class="article-body">
           <p class="next-step-jump"><a href="#aff-cta">▶ 公式ページで確認する窓口の例は本文中へ（広告を含みます）</a></p>
           <p>確定申告の準備で、いちばん時間がかかりやすいのは、1年分の取引を帳簿に入れる作業です。会計ソフトの多くは、銀行口座やクレジットカードと連携して、明細を自動で取り込む機能を用意しています。うまく使えば入力の手間は減りますが、取り込んだ明細をそのまま確定させると、二重計上や私用の取引の混入が起きることもあります。</p>
