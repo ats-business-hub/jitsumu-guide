@@ -4,13 +4,53 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ITエンジニアの転職で、GitHubや個人開発の成果物を応募書類に載せるとき。見せるもの・見せないもの、仕事のコードと権利の確認、職務経歴書への書き方｜BON ZAM SHIBA</title>
-  <meta name="description" content="IT転職の応募書類に、GitHubのアカウントや個人で作ったアプリ・ブログのURLを載せることがあります。載せるかどうかの決め方、公開前に見直すリポジトリの中身（秘密情報・会社のコード・他人の著作物）、READMEに書いておくこと、職務経歴書での書き方と面接での説明の順番を整理します。書類選考の通過や内定は保証しません。">
+  <meta name="description" content="ITエンジニアの転職で、GitHubや個人開発の成果物のURLを応募書類に載せることはありますが、必須ではありません。公開リポジトリがなくても、職務経歴書で経験を伝えられます。載せる場合に公開前に見直すこと、READMEに書くこと、職務経歴書での書き方を整理します。">
   <meta name="robots" content="index,follow">
   <meta property="og:title" content="ITエンジニアの転職で、GitHubや個人開発の成果物を応募書類に載せるとき。見せるもの・見せないもの、仕事のコードと権利の確認、職務経歴書への書き方｜BON ZAM SHIBA">
-  <meta property="og:description" content="IT転職の応募書類に、GitHubのアカウントや個人で作ったアプリ・ブログのURLを載せることがあります。載せるかどうかの決め方、公開前に見直すリポジトリの中身（秘密情報・会社のコード・他人の著作物）、READMEに書いておくこと、職務経歴書での書き方と面接での説明の順番を整理します。書類選考の通過や内定は保証しません。">
+  <meta property="og:description" content="ITエンジニアの転職で、GitHubや個人開発の成果物のURLを応募書類に載せることはありますが、必須ではありません。公開リポジトリがなくても、職務経歴書で経験を伝えられます。載せる場合に公開前に見直すこと、READMEに書くこと、職務経歴書での書き方を整理します。">
   <meta property="og:type" content="article">
   <link rel="canonical" href="https://ats-business-hub.github.io/jitsumu-guide/articles/it-github-portfolio/">
   <link rel="stylesheet" href="../../assets/css/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "GitHubの草（コントリビューション）が少ないと不利ですか。",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "活動量だけで判断されるとは限りません。見てほしいリポジトリの中身と、READMEでの説明を整えるほうが伝わりやすくなります。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "業務で作ったものを、社名を伏せて紹介してもよいですか。",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "コードや画面をそのまま載せるのは避け、職務経歴書で「どんなシステムで、何を担当したか」を文章で書くのが基本です。社名を伏せても、守秘義務の対象になる情報があります。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "チュートリアルをなぞったものでも載せてよいですか。",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "載せる場合は、教材をもとにしたことを書き、自分で加えた部分を説明してください。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "非公開のリポジトリを見てもらうことはできますか。",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "応募先に招待して見てもらう方法もありますが、相手の手間が増えます。必要な場合は、選考の担当者に確認してください。"
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <header class="site-header">
@@ -54,6 +94,7 @@
       </header>
       <div class="measure">
         <p class="pr-notice"><strong>広告（PR）について。</strong>本記事には、A8.net、バリューコマースなどのアフィリエイト（成果報酬型広告）リンクが含まれます。リンク経由で申し込みや利用があった場合、運営者が紹介料を受け取ることがあります。リンクはテキストのみです。就職、収入、税負担の軽減、投資の利益、最安値などを保証するものではありません。各サービスの対象条件・成果地点・料金は、申し込み前に公式ページで確認してください。 記事の作成方針は<a href="../../editorial/">編集方針</a>をご覧ください。</p>
+        <p class="pr-notice"><strong>先に答え。</strong>ITエンジニアの転職では、職務経歴書のほかに、GitHubのアカウントや、個人で作ったアプリ・技術ブログのURLを応募書類に載せることがあります。成果物のURLは必須ではありません。業務のコードは公開できないのが普通で、GitHubに公開リポジトリがなくても、職務経歴書で経験を伝えることはできます。載せる場合は、公開する前に、秘密情報、会社のコード、取引先の情報が残っていないかを見直してください。</p>
         <div class="article-body">
           <p>ITエンジニアの転職では、職務経歴書のほかに、GitHubのアカウントや、個人で作ったアプリ・技術ブログのURLを応募書類に載せることがあります。実際に動くものや書いたコードは、書類の文章だけでは伝わりにくい技術の幅を示す材料になる一方、見直さずに公開すると、秘密情報や前の会社の権利に関わるものを出してしまうおそれもあります。</p>
 <p>この記事は、GitHubや個人開発の成果物を応募書類に載せるときの確認点を整理したものです。法律相談ではありません。権利や契約の判断は、勤務先の規程や専門家に確認してください。書類選考の通過や内定は保証できません。</p>
